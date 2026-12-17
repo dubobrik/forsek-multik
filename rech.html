@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Форсек — 22 говорящих клипа (выбор A/B)</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f5f6fa;color:#1f2430;margin:0;padding:16px 12px 96px}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:22px;margin:0 0 6px}
+.sub{color:#5a6275;font-size:14px;margin:0 0 18px}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:14px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.chead{font-weight:700;font-size:16px;margin-bottom:6px}
+.cid{display:inline-block;background:#1e3a8a;color:#fff;border-radius:7px;padding:2px 8px;margin-right:6px;font-size:14px}
+.cline{background:#eef2ff;border-left:3px solid #2563eb;padding:8px 10px;border-radius:6px;font-size:14px;margin-bottom:6px}
+.cnote{font-size:13px;color:#475569;margin-bottom:10px}
+.vrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.vrow{grid-template-columns:1fr}}
+.vbox{background:#0f172a;border-radius:10px;overflow:hidden;padding-bottom:4px}
+.vlabel{color:#fff;font-size:12px;font-weight:600;padding:6px 10px;background:#1e293b}
+video{width:100%;max-height:420px;display:block;background:#000}
+.btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.btns button{flex:1;min-width:95px;padding:10px;border:1.5px solid #cbd5e1;border-radius:9px;background:#fff;font-size:14px;font-weight:600;cursor:pointer}
+.btns button.on{background:#16a34a;color:#fff;border-color:#16a34a}
+.btns button.redo.on{background:#dc2626;color:#fff;border-color:#dc2626}
+.cmt{display:none;width:100%;box-sizing:border-box;margin-top:8px;padding:8px 10px;border:1.5px solid #fca5a5;border-radius:8px;font-size:13px}
+.cmt.show{display:block}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#111827;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 -2px 12px rgba(0,0,0,.2)}
+.bar button{background:#22c55e;color:#052e16;border:none;border-radius:9px;padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer}
+.wait{padding:24px;color:#64748b;text-align:center;grid-column:1/-1}
+</style></head><body>
+<div class="wrap">
+  <h1>Форсек — новые говорящие клипы (готово 21 из 22)</h1>
+  <p class="sub">Послушайте варианты A и B, отметьте лучший под каждым клипом. Внизу нажмите «Скопировать выбор» и отправьте в чат. (6.8 не переделывался — голос Марии «Гамак пригодился!» наложим за кадром на монтаже.)</p>
+  
+    <div class="card" data-id="1.1">
+      <div class="chead"><span class="cid">1.1</span> <span class="ctitle">Сцена 1 · Офис утром</span></div>
+      <div class="cline">Мария: «Тридцатое декабря! Последняя рабочая неделя! Ура!»</div>
+      <div class="cnote">В обоих вариантах фраза Марии чёткая, в конце есть фоновый гомон коллег — обрежем на монтаже после «Ура!».</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.1-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.1-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.1','A')">Беру A</button>
+        <button type="button" onclick="pick('1.1','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.1','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.1', this.value)">
+    </div>
+    <div class="card" data-id="1.2a">
+      <div class="chead"><span class="cid">1.2a</span> <span class="ctitle">Сцена 1 · Роман (вывеска FORSEC)</span></div>
+      <div class="cline">Роман: «Давайте работать, не пожалеете! Такой подход к проекту только у Форсек!»</div>
+      <div class="cnote">Советуем A: чётко произносит «Форсек» (в B слышится «Фарсек»). Вывеска FORSEC на стене.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.2a-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.2a-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.2a','A')">Беру A</button>
+        <button type="button" onclick="pick('1.2a','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.2a','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.2a" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.2a', this.value)">
+    </div>
+    <div class="card" data-id="1.2b">
+      <div class="chead"><span class="cid">1.2b</span> <span class="ctitle">Сцена 1 · Ринат (ноутбук FORSEC)</span></div>
+      <div class="cline">Ринат: «Мы всё подробно расскажем, не торопитесь.»</div>
+      <div class="cnote">Оба варианта чистые по речи. Логотип FORSEC на крышке ноутбука.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.2b-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.2b-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.2b','A')">Беру A</button>
+        <button type="button" onclick="pick('1.2b','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.2b','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.2b" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.2b', this.value)">
+    </div>
+    <div class="card" data-id="1.3a">
+      <div class="chead"><span class="cid">1.3a</span> <span class="ctitle">Сцена 1 · Мария со снежинкой</span></div>
+      <div class="cline">Мария: «Александр, держи снежинку, для настроения!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.3a-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.3a-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.3a','A')">Беру A</button>
+        <button type="button" onclick="pick('1.3a','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.3a','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.3a" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.3a', this.value)">
+    </div>
+    <div class="card" data-id="1.3b">
+      <div class="chead"><span class="cid">1.3b</span> <span class="ctitle">Сцена 1 · Александр (табличка FORSEC)</span></div>
+      <div class="cline">Александр: «Маша, не мешай, я форсирую счёт клиенту, у него горит, хочет получить сегодня!»</div>
+      <div class="cnote">Оба варианта влезли целиком — послушайте интонацию в A и B. Табличка FORSEC на столе.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.3b-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.3b-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.3b','A')">Беру A</button>
+        <button type="button" onclick="pick('1.3b','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.3b','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.3b" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.3b', this.value)">
+    </div>
+    <div class="card" data-id="1.5">
+      <div class="chead"><span class="cid">1.5</span> <span class="ctitle">Сцена 1 · Сюзанна шёпотом</span></div>
+      <div class="cline">Сюзанна (шёпотом): «Для хорошего настроения!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.5-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.5-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.5','A')">Беру A</button>
+        <button type="button" onclick="pick('1.5','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.5','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.5', this.value)">
+    </div>
+    <div class="card" data-id="1.6">
+      <div class="chead"><span class="cid">1.6</span> <span class="ctitle">Сцена 1 · Склад, Максим</span></div>
+      <div class="cline">Максим: «Славик, чем ты занят? Помоги собирать груз!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.6-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.6-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.6','A')">Беру A</button>
+        <button type="button" onclick="pick('1.6','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.6','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.6" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.6', this.value)">
+    </div>
+    <div class="card" data-id="1.8">
+      <div class="chead"><span class="cid">1.8</span> <span class="ctitle">Сцена 1 · Инженеры у Нео-Ёлки</span></div>
+      <div class="cline">Олег: «Последняя деталь, и Нео-Ёлка готова.» / Владимир: «А если пользователь нажмёт сюда?..»</div>
+      <div class="cnote">Советуем B: обе фразы без обрыва (в A в конце лишнее «то...»).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.8-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.8-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.8','A')">Беру A</button>
+        <button type="button" onclick="pick('1.8','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.8','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.8" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.8', this.value)">
+    </div>
+    <div class="card" data-id="1.9">
+      <div class="chead"><span class="cid">1.9</span> <span class="ctitle">Сцена 1 · Помощники у кабинета</span></div>
+      <div class="cline">Тоня: «Иван Иванович, мы вас ждём в 11:00.» / Павел: «Дайте три минуты, я всё вам вышлю!»</div>
+      <div class="cnote">Оба варианта чистые по речи, послушайте голоса и темп.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k1.9-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k1.9-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('1.9','A')">Беру A</button>
+        <button type="button" onclick="pick('1.9','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('1.9','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-1.9" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.9', this.value)">
+    </div>
+    <div class="card" data-id="2.4">
+      <div class="chead"><span class="cid">2.4</span> <span class="ctitle">Сцена 2 · Малика и принтер (лого FORSEC)</span></div>
+      <div class="cline">Малика: «Мой кофе с корицей! Что с принтером?!»</div>
+      <div class="cnote">Советуем B: чёткая речь (в A без звука). Логотип FORSEC на принтере.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k2.4-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('2.4','A')">Беру A</button>
+        <button type="button" onclick="pick('2.4','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('2.4','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-2.4" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('2.4', this.value)">
+    </div>
+    <div class="card" data-id="2.5">
+      <div class="chead"><span class="cid">2.5</span> <span class="ctitle">Сцена 2 · Смайлик на мониторах</span></div>
+      <div class="cline">Ольга: «Где мой отчёт?!» / Александр: «Всё рухнуло, я пропал!»</div>
+      <div class="cnote">Советуем B: чистые обе реплики (в A есть лишнее слово в середине).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k2.5-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k2.5-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('2.5','A')">Беру A</button>
+        <button type="button" onclick="pick('2.5','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('2.5','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-2.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('2.5', this.value)">
+    </div>
+    <div class="card" data-id="3.1">
+      <div class="chead"><span class="cid">3.1</span> <span class="ctitle">Сцена 3 · Переговорная (экран FORSEC)</span></div>
+      <div class="cline">Валентина: «Коллеги, у нас есть решение?»</div>
+      <div class="cnote">Оба варианта чистые по речи. Логотип FORSEC на экране переговорной.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k3.1-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k3.1-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('3.1','A')">Беру A</button>
+        <button type="button" onclick="pick('3.1','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('3.1','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-3.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.1', this.value)">
+    </div>
+    <div class="card" data-id="3.3">
+      <div class="chead"><span class="cid">3.3</span> <span class="ctitle">Сцена 3 · Ольга со сметой</span></div>
+      <div class="cline">Ольга: «Смета на экстренный ремонт: изолента, корвалол, аспирин. Одобрено.»</div>
+      <div class="cnote">Советуем B: чёткое «смета на экстренный ремонт» (в A слышится «сметана»).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k3.3-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k3.3-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('3.3','A')">Беру A</button>
+        <button type="button" onclick="pick('3.3','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('3.3','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-3.3" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.3', this.value)">
+    </div>
+    <div class="card" data-id="3.8">
+      <div class="chead"><span class="cid">3.8</span> <span class="ctitle">Сцена 3 · Перенос созвонов</span></div>
+      <div class="cline">Тоня: «Все созвоны переносим на завтра!» / Павел: «Клиент вот-вот будет!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k3.8-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k3.8-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('3.8','A')">Беру A</button>
+        <button type="button" onclick="pick('3.8','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('3.8','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-3.8" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.8', this.value)">
+    </div>
+    <div class="card" data-id="4.1">
+      <div class="chead"><span class="cid">4.1</span> <span class="ctitle">Сцена 4 · Бухгалтерия</span></div>
+      <div class="cline">Ольга: «Внеплановая закупка одобрена!» / Малика: «Уже провела!»</div>
+      <div class="cnote">Советуем B: обе фразы чёткие (в A смазаны слова).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.1-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.1-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.1','A')">Беру A</button>
+        <button type="button" onclick="pick('4.1','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.1','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.1', this.value)">
+    </div>
+    <div class="card" data-id="4.3a">
+      <div class="chead"><span class="cid">4.3a</span> <span class="ctitle">Сцена 4 · Олег и Андрей у Нео-Ёлки</span></div>
+      <div class="cline">Олег: «Перепаиваю контакты!» / Андрей: «Почти готово!»</div>
+      <div class="cnote">Советуем B: чёткое «Перепаиваю контакты!» (в A смазано первое слово).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.3a-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.3a-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.3a','A')">Беру A</button>
+        <button type="button" onclick="pick('4.3a','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.3a','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.3a" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.3a', this.value)">
+    </div>
+    <div class="card" data-id="4.3b">
+      <div class="chead"><span class="cid">4.3b</span> <span class="ctitle">Сцена 4 · Владимир с блокнотом</span></div>
+      <div class="cline">Владимир: «Проверяю каждый шаг.»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.3b-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.3b-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.3b','A')">Беру A</button>
+        <button type="button" onclick="pick('4.3b','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.3b','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.3b" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.3b', this.value)">
+    </div>
+    <div class="card" data-id="4.4">
+      <div class="chead"><span class="cid">4.4</span> <span class="ctitle">Сцена 4 · Переговорная с клиентом</span></div>
+      <div class="cline">Мария: «Угощайтесь мандаринами!» / Иван Иванович: «Ну и истории у вас, Роман!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.4-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.4-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.4','A')">Беру A</button>
+        <button type="button" onclick="pick('4.4','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.4','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.4" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.4', this.value)">
+    </div>
+    <div class="card" data-id="4.5">
+      <div class="chead"><span class="cid">4.5</span> <span class="ctitle">Сцена 4 · Марина и Настя</span></div>
+      <div class="cline">Марина: «Надо быстрее! Скоро придёт Иван Иваныч!» / Настя: «Гирлянду повесила!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.5-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.5-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.5','A')">Беру A</button>
+        <button type="button" onclick="pick('4.5','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.5','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.5', this.value)">
+    </div>
+    <div class="card" data-id="4.6">
+      <div class="chead"><span class="cid">4.6</span> <span class="ctitle">Сцена 4 · Валентина в рацию</span></div>
+      <div class="cline">Валентина: «Склад, где прототип? Андрей, доложите!»</div>
+      <div class="cnote">Оба варианта чистые по речи.</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k4.6-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k4.6-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('4.6','A')">Беру A</button>
+        <button type="button" onclick="pick('4.6','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('4.6','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-4.6" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.6', this.value)">
+    </div>
+    <div class="card" data-id="5.2">
+      <div class="chead"><span class="cid">5.2</span> <span class="ctitle">Сцена 5 · Голографический снег</span></div>
+      <div class="cline">Мария: «Смотрите, снег! Прямо в офисе!» / Александр: «Такого в счетах не было...»</div>
+      <div class="cnote">Проверьте оба варианта на слух.</div>
+      <div class="vrow"><div class="wait">Клип ещё генерируется...</div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('5.2','A')">Беру A</button>
+        <button type="button" onclick="pick('5.2','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('5.2','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-5.2" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('5.2', this.value)">
+    </div>
+    <div class="card" data-id="6.1">
+      <div class="chead"><span class="cid">6.1</span> <span class="ctitle">Сцена 6 · Финал у ёлки</span></div>
+      <div class="cline">Все хором: «С Новым годом!»</div>
+      <div class="cnote">Советуем A: чистое «С Новым годом!» (в B в конце лишнее слово).</div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" src="rech/k6.1-A.mp4"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" src="rech/k6.1-B.mp4"></video></div></div>
+      <div class="btns">
+        <button type="button" onclick="pick('6.1','A')">Беру A</button>
+        <button type="button" onclick="pick('6.1','B')">Беру B</button>
+        <button type="button" class="redo" onclick="pick('6.1','переделать')">Переделать</button>
+      </div>
+      <input class="cmt" id="cmt-6.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('6.1', this.value)">
+    </div>
+</div>
+<div class="bar">
+  <span id="cnt">Выбрано 0 из 22</span>
+  <button type="button" onclick="copyRes()">Скопировать выбор</button>
+</div>
+<script>
+const KEY = 'forsek-rech-1712';
+const CKEY = 'forsek-rech-1712-cmt';
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');
+let cm = JSON.parse(localStorage.getItem(CKEY) || '{}');
+function render(){
+  document.querySelectorAll('.card').forEach(c => {
+    const id = c.dataset.id, v = st[id];
+    c.querySelectorAll('.btns button').forEach(b => {
+      const bv = b.textContent.includes('A') ? 'A' : b.textContent.includes('B') ? 'B' : 'переделать';
+      b.classList.toggle('on', v === bv);
+    });
+    const inp = document.getElementById('cmt-' + id);
+    if (inp) { inp.value = cm[id] || ''; inp.classList.toggle('show', v === 'переделать'); }
+  });
+  document.getElementById('cnt').textContent = 'Выбрано ' + Object.keys(st).length + ' из 22';
+}
+function pick(id, v){ st[id] = v; localStorage.setItem(KEY, JSON.stringify(st)); render(); }
+function saveCmt(id, val){ cm[id] = val; localStorage.setItem(CKEY, JSON.stringify(cm)); }
+function copyRes(){
+  const ids = ['1.1', '1.2a', '1.2b', '1.3a', '1.3b', '1.5', '1.6', '1.8', '1.9', '2.4', '2.5', '3.1', '3.3', '3.8', '4.1', '4.3a', '4.3b', '4.4', '4.5', '4.6', '5.2', '6.1'];
+  const parts = ids.map(id => {
+    const v = st[id] || 'не выбран';
+    return v === 'переделать' && cm[id] ? id + ' переделать (' + cm[id].trim() + ')' : id + ' ' + v;
+  });
+  const txt = 'Выбор говорящих клипов Форсек: ' + parts.join(', ');
+  navigator.clipboard.writeText(txt).then(() => alert('Скопировано! Вставьте в чат.')).catch(() => prompt('Скопируйте текст:', txt));
+}
+render();
+</script></body></html>
