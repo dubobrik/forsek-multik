@@ -21,8 +21,8 @@ video{width:100%;max-height:420px;display:block;background:#000}
 .btns button{flex:1;min-width:95px;padding:10px;border:1.5px solid #cbd5e1;border-radius:9px;background:#fff;font-size:14px;font-weight:600;cursor:pointer}
 .btns button.on{background:#16a34a;color:#fff;border-color:#16a34a}
 .btns button.redo.on{background:#dc2626;color:#fff;border-color:#dc2626}
-.cmt{display:none;width:100%;box-sizing:border-box;margin-top:8px;padding:8px 10px;border:1.5px solid #fca5a5;border-radius:8px;font-size:13px}
-.cmt.show{display:block}
+.cmt{display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:8px 10px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:13px}
+.cmt.redo{border-color:#fca5a5;background:#fff5f5}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#111827;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 -2px 12px rgba(0,0,0,.2)}
 .bar button{background:#22c55e;color:#052e16;border:none;border-radius:9px;padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer}
 .wait{padding:24px;color:#64748b;text-align:center;grid-column:1/-1}
@@ -41,7 +41,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.1','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.1','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.1', this.value)">
+      <input class="cmt" id="cmt-1.1" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.1', this.value)">
     </div>
     <div class="card" data-id="1.2a">
       <div class="chead"><span class="cid">1.2a</span> <span class="ctitle">Сцена 1 · Роман (вывеска FORSEC)</span></div>
@@ -53,7 +53,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.2a','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.2a','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.2a" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.2a', this.value)">
+      <input class="cmt" id="cmt-1.2a" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.2a', this.value)">
     </div>
     <div class="card" data-id="1.2b">
       <div class="chead"><span class="cid">1.2b</span> <span class="ctitle">Сцена 1 · Ринат в наушниках (ноутбук FORSEC)</span></div>
@@ -65,7 +65,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.2b','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.2b','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.2b" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.2b', this.value)">
+      <input class="cmt" id="cmt-1.2b" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.2b', this.value)">
     </div>
     <div class="card" data-id="1.3a">
       <div class="chead"><span class="cid">1.3a</span> <span class="ctitle">Сцена 1 · Мария со снежинкой</span></div>
@@ -77,7 +77,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.3a','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.3a','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.3a" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.3a', this.value)">
+      <input class="cmt" id="cmt-1.3a" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.3a', this.value)">
     </div>
     <div class="card" data-id="1.3b">
       <div class="chead"><span class="cid">1.3b</span> <span class="ctitle">Сцена 1 · Александр (табличка FORSEC)</span></div>
@@ -89,7 +89,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.3b','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.3b','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.3b" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.3b', this.value)">
+      <input class="cmt" id="cmt-1.3b" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.3b', this.value)">
     </div>
     <div class="card" data-id="1.5">
       <div class="chead"><span class="cid">1.5</span> <span class="ctitle">Сцена 1 · Сюзанна шёпотом</span></div>
@@ -101,7 +101,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.5','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.5','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.5', this.value)">
+      <input class="cmt" id="cmt-1.5" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.5', this.value)">
     </div>
     <div class="card" data-id="1.6">
       <div class="chead"><span class="cid">1.6</span> <span class="ctitle">Сцена 1 · Склад, Максим (плакат FORSEC)</span></div>
@@ -113,7 +113,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.6','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.6','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.6" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.6', this.value)">
+      <input class="cmt" id="cmt-1.6" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.6', this.value)">
     </div>
     <div class="card" data-id="1.8">
       <div class="chead"><span class="cid">1.8</span> <span class="ctitle">Сцена 1 · Инженеры у Нео-Ёлки (ноутбук FORSEC)</span></div>
@@ -125,7 +125,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.8','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.8','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.8" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.8', this.value)">
+      <input class="cmt" id="cmt-1.8" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.8', this.value)">
     </div>
     <div class="card" data-id="1.9">
       <div class="chead"><span class="cid">1.9</span> <span class="ctitle">Сцена 1 · Помощники у кабинета (окно FORSEC)</span></div>
@@ -137,7 +137,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('1.9','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('1.9','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-1.9" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('1.9', this.value)">
+      <input class="cmt" id="cmt-1.9" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('1.9', this.value)">
     </div>
     <div class="card" data-id="2.4">
       <div class="chead"><span class="cid">2.4</span> <span class="ctitle">Сцена 2 · Малика и принтер (лого FORSEC)</span></div>
@@ -149,7 +149,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('2.4','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('2.4','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-2.4" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('2.4', this.value)">
+      <input class="cmt" id="cmt-2.4" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('2.4', this.value)">
     </div>
     <div class="card" data-id="2.5">
       <div class="chead"><span class="cid">2.5</span> <span class="ctitle">Сцена 2 · Смайлик на мониторах (стол FORSEC)</span></div>
@@ -161,7 +161,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('2.5','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('2.5','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-2.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('2.5', this.value)">
+      <input class="cmt" id="cmt-2.5" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('2.5', this.value)">
     </div>
     <div class="card" data-id="3.1">
       <div class="chead"><span class="cid">3.1</span> <span class="ctitle">Сцена 3 · Переговорная (экран FORSEC)</span></div>
@@ -173,7 +173,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('3.1','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('3.1','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-3.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.1', this.value)">
+      <input class="cmt" id="cmt-3.1" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('3.1', this.value)">
     </div>
     <div class="card" data-id="3.3">
       <div class="chead"><span class="cid">3.3</span> <span class="ctitle">Сцена 3 · Ольга со сметой (экран FORSEC)</span></div>
@@ -185,7 +185,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('3.3','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('3.3','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-3.3" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.3', this.value)">
+      <input class="cmt" id="cmt-3.3" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('3.3', this.value)">
     </div>
     <div class="card" data-id="3.8">
       <div class="chead"><span class="cid">3.8</span> <span class="ctitle">Сцена 3 · Перенос созвонов (экран FORSEC)</span></div>
@@ -197,7 +197,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('3.8','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('3.8','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-3.8" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('3.8', this.value)">
+      <input class="cmt" id="cmt-3.8" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('3.8', this.value)">
     </div>
     <div class="card" data-id="4.1">
       <div class="chead"><span class="cid">4.1</span> <span class="ctitle">Сцена 4 · Бухгалтерия (вывеска FORSEC)</span></div>
@@ -209,7 +209,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('4.1','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('4.1','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-4.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.1', this.value)">
+      <input class="cmt" id="cmt-4.1" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('4.1', this.value)">
     </div>
     <div class="card" data-id="4.3">
       <div class="chead"><span class="cid">4.3</span> <span class="ctitle">Сцена 4 · Все трое инженеров вместе</span></div>
@@ -221,7 +221,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('4.3','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('4.3','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-4.3" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.3', this.value)">
+      <input class="cmt" id="cmt-4.3" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('4.3', this.value)">
     </div>
     <div class="card" data-id="4.4">
       <div class="chead"><span class="cid">4.4</span> <span class="ctitle">Сцена 4 · Переговорная с клиентом (ноутбук FORSEC)</span></div>
@@ -233,7 +233,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('4.4','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('4.4','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-4.4" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.4', this.value)">
+      <input class="cmt" id="cmt-4.4" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('4.4', this.value)">
     </div>
     <div class="card" data-id="4.5">
       <div class="chead"><span class="cid">4.5</span> <span class="ctitle">Сцена 4 · Марина и Настя (экран FORSEC)</span></div>
@@ -245,19 +245,19 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('4.5','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('4.5','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-4.5" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.5', this.value)">
+      <input class="cmt" id="cmt-4.5" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('4.5', this.value)">
     </div>
     <div class="card" data-id="4.6">
       <div class="chead"><span class="cid">4.6</span> <span class="ctitle">Сцена 4 · Валентина в рацию</span></div>
       <div class="cline">Валентина: «Склад, где прототип? Андрей, доложите!»</div>
       <div class="cnote">Убран логотип со стекла — чистый кадр.</div>
-      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A (+ логотип)</div><video controls playsinline preload="metadata" poster="rech/k4.6-A.jpg?v=1797501862" src="rech/k4.6-A.mp4?v=1797501862"></video></div><div class="vbox"><div class="vlabel">Вариант B (+ логотип)</div><video controls playsinline preload="metadata" poster="rech/k4.6-B.jpg?v=1797501862" src="rech/k4.6-B.mp4?v=1797501862"></video></div></div>
+      <div class="vrow"><div class="vbox"><div class="vlabel">Вариант A</div><video controls playsinline preload="metadata" poster="rech/k4.6-A.jpg?v=1797501862" src="rech/k4.6-A.mp4?v=1797501862"></video></div><div class="vbox"><div class="vlabel">Вариант B</div><video controls playsinline preload="metadata" poster="rech/k4.6-B.jpg?v=1797501862" src="rech/k4.6-B.mp4?v=1797501862"></video></div></div>
       <div class="btns">
         <button type="button" onclick="pick('4.6','A')">Беру A</button>
         <button type="button" onclick="pick('4.6','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('4.6','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-4.6" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('4.6', this.value)">
+      <input class="cmt" id="cmt-4.6" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('4.6', this.value)">
     </div>
     <div class="card" data-id="5.2">
       <div class="chead"><span class="cid">5.2</span> <span class="ctitle">Сцена 5 · Голографический снег (лого FORSEC за котом)</span></div>
@@ -269,7 +269,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('5.2','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('5.2','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-5.2" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('5.2', this.value)">
+      <input class="cmt" id="cmt-5.2" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('5.2', this.value)">
     </div>
     <div class="card" data-id="6.1">
       <div class="chead"><span class="cid">6.1</span> <span class="ctitle">Сцена 6 · Финал у ёлки (падающий логотип FORSEC)</span></div>
@@ -281,7 +281,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('6.1','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('6.1','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-6.1" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('6.1', this.value)">
+      <input class="cmt" id="cmt-6.1" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('6.1', this.value)">
     </div>
     <div class="card" data-id="6.8">
       <div class="chead"><span class="cid">6.8</span> <span class="ctitle">Сцена 6 · Кот в гамаке и брошь Валентины</span></div>
@@ -293,7 +293,7 @@ video{width:100%;max-height:420px;display:block;background:#000}
         <button type="button" onclick="pick('6.8','B')">Беру B</button>
         <button type="button" class="redo" onclick="pick('6.8','переделать')">Переделать</button>
       </div>
-      <input class="cmt" id="cmt-6.8" placeholder="Если переделать — напишите, что именно поправить..." oninput="saveCmt('6.8', this.value)">
+      <input class="cmt" id="cmt-6.8" placeholder="Комментарий (если нужно что-то поправить)..." oninput="saveCmt('6.8', this.value)">
     </div>
 </div>
 <div class="bar">
@@ -313,7 +313,7 @@ function render(){
       b.classList.toggle('on', v === bv);
     });
     const inp = document.getElementById('cmt-' + id);
-    if (inp) { inp.value = cm[id] || ''; inp.classList.toggle('show', v === 'переделать'); }
+    if (inp) { inp.value = cm[id] || ''; inp.classList.toggle('redo', v === 'переделать'); }
   });
   document.getElementById('cnt').textContent = 'Выбрано ' + Object.keys(st).length + ' из 22';
 }
@@ -323,7 +323,8 @@ function copyRes(){
   const ids = ['1.1', '1.2a', '1.2b', '1.3a', '1.3b', '1.5', '1.6', '1.8', '1.9', '2.4', '2.5', '3.1', '3.3', '3.8', '4.1', '4.3', '4.4', '4.5', '4.6', '5.2', '6.1', '6.8'];
   const parts = ids.map(id => {
     const v = st[id] || 'не выбран';
-    return v === 'переделать' && cm[id] ? id + ' переделать (' + cm[id].trim() + ')' : id + ' ' + v;
+    const note = (cm[id] || '').trim();
+    return note ? id + ' ' + v + ' (' + note + ')' : id + ' ' + v;
   });
   const txt = 'Выбор говорящих клипов Форсек: ' + parts.join(', ');
   navigator.clipboard.writeText(txt).then(() => alert('Скопировано! Вставьте в чат.')).catch(() => prompt('Скопируйте текст:', txt));
